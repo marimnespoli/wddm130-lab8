@@ -1,0 +1,12 @@
+<nav class="top_menu">
+  <ul>
+    <li><a href="/">Order Form</a></li>
+    <li><a href="/allOrders">All Orders</a></li>
+    <% if (loggedIn) { %>
+      <li style="float:right;"><a href="/logout">Logout</a></li>
+      <li style="float:right;">Welcome, <%=user%> |</li>
+    <% } else { %>
+      <li><a href="/login">Login</a></li>
+    <% } %>
+  </ul>
+</nav>

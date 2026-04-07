@@ -1,0 +1,37 @@
+  <%- include('layouts/header') -%>
+  <%- include('layouts/nav') -%>
+  <main>
+    <h2>All Orders</h2>
+    <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Campus</th>
+            <th>Tickets</th>
+            <th>Lunch</th>
+            <th>Subtotal</th>
+            <th>Tax</th>
+            <th>Total</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% if(typeof(datax)!='undefined'){
+              datax.forEach((order)=>{%>
+                <tr>
+                  <td><%=order.name %></td>
+                  <td><%=order.email %></td>
+                  <td><%=order.campus %></td>
+                  <td><%=order.ticket %></td>
+                  <td><%=order.lunch %></td>
+                  <td>$<%=order.sub %></td>
+                  <td>$<%=order.tax %></td>
+                  <td>$<%=order.total %></td>
+                </tr>
+              <%})
+          }%>
+        </tbody>
+    </table>
+  </main>
+
+  <%- include('layouts/footer') -%>
