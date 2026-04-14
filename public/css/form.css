@@ -128,3 +128,27 @@ h2{
 #error {
   color: red;
 }
+.btn-update, .btn-delete {
+    display: inline-block;
+    padding: 5px 12px;
+    margin: 2px;
+    border-radius: 6px;
+    font-family: 'Kalam', cursive;
+    font-size: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.btn-update {
+    background-color: #0781b2;
+    color: white;
+}
+.btn-update:hover {
+    background-color: #055a82;
+}
+.btn-delete {
+    background-color: #bc2990;
+    color: white;
+}
+.btn-delete:hover {
+    background-color: #8c087a;
+}

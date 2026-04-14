@@ -13,6 +13,7 @@
             <th>Subtotal</th>
             <th>Tax</th>
             <th>Total</th>
+            <th>Actions</th>
           </tr>
         </thead>
         <tbody>
@@ -27,6 +28,10 @@
                   <td>$<%=order.sub %></td>
                   <td>$<%=order.tax %></td>
                   <td>$<%=order.total %></td>
+                  <td>
+                    <a href="/orders/edit/<%= order._id %>" class="btn-update">Update</a>
+                    <a href="/orders/delete/<%= order._id %>" class="btn-delete" onclick="return confirm('Are you sure you want to delete this order?')">Delete</a>
+                  </td>
                 </tr>
               <%})
           }%>
